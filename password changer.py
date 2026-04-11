@@ -1,5 +1,5 @@
 
-people = ["ianek"]
+people = ["ben"]
 trys = 0
 while True:
 
